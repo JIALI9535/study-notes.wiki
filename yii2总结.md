@@ -4,8 +4,10 @@
 ***
 
 * 数据库
+
 * * 分库
 `Html::a($model[$column->attribute], '#',['data-toggle' => 'modal', 'data-target' => '#reply','data-data' => Json::encode($model), 'data-action' => 'view','class' => 'center-block', 'style' => 'width:180px']);`
+
 * 小部件
 
 * 后台设计的常用的小函数
