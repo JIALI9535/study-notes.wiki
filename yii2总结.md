@@ -26,11 +26,11 @@ GridView 结合model一起，实现代码如下：
             <form>
                 <div class="modal-body">
                     <div class="form-group">
-                        <label>玩家标题：</label>
+                        <label>标题：</label>
                         <span class="question-title"> </span>
                     </div>
                     <div class="form-group">
-                        <label>玩家内容：</label>
+                        <label>内容：</label>
                         <span class="question-content"> </span>
                     </div>
                     <div class="form-group">
@@ -44,7 +44,6 @@ GridView 结合model一起，实现代码如下：
                 </div>
 
             <div class="modal-footer">
-<!--                <button type="button" class="btn btn-default" data-dismiss="modal">关闭</button>-->
                 <button id="reply-player" type="button" class="btn btn-primary">确认回复</button>
             </div>
             </form>
