@@ -15,6 +15,7 @@ GridView 结合model一起，实现代码如下：
       'data-target' => '#reply','data-data' => Json::encode($model), 'data-action' => 'view',
       'class' => 'center-block', 'style' => 'width:180px']);
 ```
+ps data-*  属性
 ```php
    <div class="modal fade" id="reply" tabindex="-1" role="dialog" aria-labelledby="myContentModalLabel" aria-hidden="true">
     <div class="modal-dialog">
